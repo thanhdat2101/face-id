@@ -17,4 +17,6 @@ public class AttendanceResponse {
     private double similarity;
 
     private String message;
+
+    private boolean alreadyCheckedIn;
 }
